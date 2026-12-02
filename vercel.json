@@ -1,0 +1,11 @@
+{
+  "headers": [
+    {
+      "source": "/games/(.*)\\.apk",
+      "headers": [
+        { "key": "Content-Type", "value": "application/vnd.android.package-archive" },
+        { "key": "Content-Disposition", "value": "attachment; filename=\"ArrowPuzzle.apk\"; filename*=UTF-8''%ED%99%94%EC%82%B4%ED%83%88%EC%B6%9C.apk" }
+      ]
+    }
+  ]
+}
