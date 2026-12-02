@@ -36,6 +36,8 @@ a{color:var(--a)}a:hover{color:var(--a-hover)}
 .navpill{box-shadow:var(--nav-sh)}
 [data-theme="light"] .fbox{border:1.5px solid #188aec;padding:28px 36px}
 @media (max-width:1100px){.cursor-tags{display:none!important}}
+.fab{position:fixed;right:24px;z-index:20;width:60px;height:60px;border-radius:50%;border:1.5px solid var(--top-bd);background:var(--top-bg);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:var(--top-sh);padding:0}
+.fab:hover,.fab:focus-visible{border-color:var(--top-fg);outline:none;transform:scale(1.06)}
 .hnd{position:absolute;width:10px;height:10px;background:#ffffff;border:1.5px solid #188aec;box-sizing:border-box}
 </style>
 <style>
@@ -55,6 +57,7 @@ html{scroll-behavior:smooth}
 .cursor-tags{display:none!important}
 .theme-sw{padding:6px 10px!important;font-size:12px!important}
 #toTop{right:16px!important;bottom:16px!important;width:50px!important;height:50px!important}
+#themeFab{right:16px!important;bottom:76px!important;width:50px!important;height:50px!important}
 }
 </style>
 </head>
@@ -77,6 +80,7 @@ html{scroll-behavior:smooth}
 </div>
 </header>
 
+<button type="button" id="themeFab" class="fab" aria-label="라이트 모드로 바꾸기" title="라이트 모드로 바꾸기" style="bottom:96px"><svg class="only-dark" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffd166" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4.4" fill="#ffd166"/><path d="M12 2v2.6M12 19.4V22M2 12h2.6M19.4 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg><svg class="only-light" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z" fill="#4038b1"/></svg></button>
 <button type="button" id="toTop" aria-label="맨 위로 이동" style="position:fixed;right:24px;bottom:24px;z-index:20;width:60px;height:60px;border-radius:50%;border:1.5px solid var(--top-bd);background:var(--top-bg);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:var(--top-fg);font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:12px;letter-spacing:0.08em;text-shadow:var(--top-ts);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;cursor:pointer;box-shadow:var(--top-sh)"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 14 L12 8 L18 14"/></svg>TOP</button>
 
 <section id="top" style="position:relative;padding:170px 0 60px">
@@ -334,10 +338,10 @@ render();
 var tt=document.getElementById('toTop');function onS(){tt.classList.toggle('show',window.scrollY>400);}
 window.addEventListener('scroll',onS,{passive:true});onS();
 tt.onclick=function(){window.scrollTo({top:0,behavior:'smooth'});};
-var sw=document.getElementById('themeSw'),H=document.documentElement;
-function setT(t,save){H.setAttribute('data-theme',t);sw.setAttribute('aria-checked',String(t==='light'));var mc=document.querySelector('meta[name=theme-color]');if(mc)mc.content=t==='light'?'#ffffff':'#00030a';if(save){try{localStorage.setItem('kmj-theme',t);}catch(e){}}}
+var sw=document.getElementById('themeSw'),fb2=document.getElementById('themeFab'),H=document.documentElement;
+function setT(t,save){H.setAttribute('data-theme',t);sw.setAttribute('aria-checked',String(t==='light'));var lb=t==='light'?'다크 모드로 바꾸기':'라이트 모드로 바꾸기';fb2.setAttribute('aria-label',lb);fb2.title=lb;var mc=document.querySelector('meta[name=theme-color]');if(mc)mc.content=t==='light'?'#ffffff':'#00030a';if(save){try{localStorage.setItem('kmj-theme',t);}catch(e){}}}
 setT(H.getAttribute('data-theme')||'dark',false);
-sw.onclick=function(){setT(H.getAttribute('data-theme')==='light'?'dark':'light',true);};
+sw.onclick=fb2.onclick=function(){setT(H.getAttribute('data-theme')==='light'?'dark':'light',true);};
 })();
 </script>
 </body>
