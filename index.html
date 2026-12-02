@@ -20,6 +20,10 @@ a{color:#ccd6f6}a:hover{color:#ffffff}
 .pill{display:inline-block;padding:12px 26px;border-radius:999px;border:1px solid #ffffff;color:#ffffff;font-family:'Gowun Dodum',sans-serif;font-size:18px;background:rgba(118,60,172,0.40);cursor:pointer;text-decoration:none}
 .chip{display:inline-block;padding:9px 18px;border-radius:999px;border:1px solid rgba(255,255,255,0.7);background:rgba(118,60,172,0.40);color:#fff;font-size:15px}
 .ring{width:72px;height:72px;border-radius:50%;flex:0 0 auto}
+.orbs .orb{animation:orbGlow 4.5s ease-in-out infinite}
+.orbs .orb:nth-child(2){animation-delay:.5s}.orbs .orb:nth-child(3){animation-delay:1s}.orbs .orb:nth-child(4){animation-delay:1.5s}.orbs .orb:nth-child(5){animation-delay:2s}.orbs .orb:nth-child(6){animation-delay:2.5s}.orbs .orb:nth-child(7){animation-delay:3s}.orbs .orb:nth-child(8){animation-delay:3.5s}.orbs .orb:nth-child(9){animation-delay:4s}
+@keyframes orbGlow{0%,22%,100%{filter:brightness(1);box-shadow:0 0 0 1px rgba(255,255,255,0.06)}8%{filter:brightness(1.55);box-shadow:0 0 0 1px rgba(255,255,255,0.5),0 0 28px 6px rgba(181,124,240,0.8),inset 0 0 22px rgba(225,139,247,0.55)}}
+@media (prefers-reduced-motion:reduce){.orbs .orb{animation:none}}
 </style>
 <style>
 html{scroll-behavior:smooth}
@@ -83,7 +87,7 @@ html{scroll-behavior:smooth}
 </div>
 </div>
 </div>
-<div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:22px;margin-top:40px">
+<div class="wrap orbs" style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:22px;margin-top:40px">
 <div class="orb">Claude</div><div class="orb">Gemini</div><div class="orb">ChatGPT</div><div class="orb">Suno</div>
 <div class="orb" style="width:120px;height:120px;background:radial-gradient(circle,#e18bf7 0%,#763cac 55%,#251c31 100%);font-size:16px;font-weight:700">Claude<br>Code</div>
 <div class="orb">AICE<br>1급</div><div class="orb">컴활<br>1급</div><div class="orb">JLPT<br>N2</div><div class="orb">한국사<br>1급</div>
