@@ -25,7 +25,7 @@ a{color:#ccd6f6}a:hover{color:#ffffff}
 html{scroll-behavior:smooth}
 #toTop{opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .25s,transform .25s,visibility .25s}
 #toTop.show{opacity:1;visibility:visible;transform:none}
-#toTop:hover{background:#900df7!important}
+#toTop:hover,#toTop:focus-visible{background:rgba(118,60,172,0.75)!important;border-color:#ffffff!important;outline:none}
 @media (max-width:760px){
 .wrap{padding:0 20px}
 #hdr{position:relative!important}
@@ -55,7 +55,7 @@ html{scroll-behavior:smooth}
 </div>
 </header>
 
-<button type="button" id="toTop" aria-label="맨 위로 이동" style="position:fixed;right:24px;bottom:24px;z-index:20;width:58px;height:58px;border-radius:50%;border:1px solid rgba(255,255,255,0.75);background:rgba(118,60,172,0.88);color:#ffffff;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:12px;letter-spacing:0.06em;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;cursor:pointer;box-shadow:0 6px 24px rgba(144,13,247,0.45)"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 14 L12 8 L18 14"/></svg>TOP</button>
+<button type="button" id="toTop" aria-label="맨 위로 이동" style="position:fixed;right:24px;bottom:24px;z-index:20;width:60px;height:60px;border-radius:50%;border:1.5px solid rgba(255,255,255,0.55);background:rgba(10,14,40,0.55);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#ffffff;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:12px;letter-spacing:0.08em;text-shadow:0 1px 2px rgba(0,0,0,0.6);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;cursor:pointer;box-shadow:0 0 0 4px rgba(181,124,240,0.18),0 8px 24px rgba(0,0,0,0.35)"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" style="filter:drop-shadow(0 1px 1px rgba(0,0,0,0.6))"><path d="M6 14 L12 8 L18 14"/></svg>TOP</button>
 
 <section id="top" style="position:relative;padding:170px 0 60px">
 <svg aria-hidden="true" viewBox="0 0 1440 900" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none">
