@@ -261,7 +261,8 @@ html{scroll-behavior:smooth}
 <p style="margin:0 0 6px;font-family:'Poppins',sans-serif;font-weight:600;color:var(--fg13);font-size:16px">WEEK <span data-f="n"></span> · <span data-f="cat"></span></p>
 <h3 style="margin:0 0 20px;font-family:'Poppins','Noto Sans KR',sans-serif;font-weight:600;color:var(--fg12);font-size:clamp(26px,2.6vw,34px);line-height:1.3"><span data-f="title"></span></h3>
 <div class="glass" style="padding:22px 24px;background:var(--bg16);font-family:'Poppins','Noto Sans KR',sans-serif;font-weight:500;color:var(--fg12);font-size:16px;line-height:1.7"><span data-f="desc"></span></div>
-<a href="#" data-href target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:10px;margin-top:22px;color:var(--fg1);font-weight:700;text-decoration:none;font-size:16px"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M4.9 4.9l2.8 2.8M2 12h4"/><path d="M11 11l11 4-5 2-2 5z" fill="currentColor"/></svg>PDF 열기 · <span data-f="pages"></span>쪽</a>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px"><a href="#" data-href target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:10px;margin-top:22px;color:var(--fg1);font-weight:700;text-decoration:none;font-size:16px"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M4.9 4.9l2.8 2.8M2 12h4"/><path d="M11 11l11 4-5 2-2 5z" fill="currentColor"/></svg>PDF 열기 · <span data-f="pages"></span>쪽</a>
+<a href="#" data-pptx download style="display:inline-flex;align-items:center;gap:8px;margin-top:22px;color:var(--fg5);font-weight:700;text-decoration:none;font-size:16px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>PPTX 원본 받기</a></div>
 </div>
 <a href="#" data-href target="_blank" rel="noopener" style="flex:1 1 380px;min-width:0;position:relative;display:block;padding:24px 0 0 24px">
 <span aria-hidden="true" style="position:absolute;left:0;top:0;right:24px;bottom:24px;border-radius:12px;background:var(--bg17)"></span>
@@ -274,7 +275,7 @@ html{scroll-behavior:smooth}
 
 </div>
 <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:28px;margin-top:70px">
-<div style="display:flex;align-items:center;gap:16px;padding:16px 32px 16px 18px;border-radius:90px;background:var(--bg19)"><span class="ring" style="background:radial-gradient(circle,var(--bg20) 58%,transparent 60%),conic-gradient(var(--bg21) 0 100%)"></span><span style="text-align:left"><b style="font-size:24px">10개</b><br><span style="font-size:16px;color:var(--fg14)">학기 산출물</span></span></div>
+<div style="display:flex;align-items:center;gap:16px;padding:16px 32px 16px 18px;border-radius:90px;background:var(--bg19)"><span class="ring" style="background:radial-gradient(circle,var(--bg20) 58%,transparent 60%),conic-gradient(var(--bg21) 0 100%)"></span><span style="text-align:left"><b style="font-size:24px">12개</b><br><span style="font-size:16px;color:var(--fg14)">학기 산출물</span></span></div>
 <div style="display:flex;align-items:center;gap:16px;padding:16px 32px 16px 18px;border-radius:90px;background:var(--bg19)"><span class="ring" style="background:radial-gradient(circle,var(--bg20) 58%,transparent 60%),conic-gradient(var(--bg22) 0 100%)"></span><span style="text-align:left"><b style="font-size:24px">3회</b><br><span style="font-size:16px;color:var(--fg14)">AI·창업 대회 수상</span></span></div>
 <div style="display:flex;align-items:center;gap:16px;padding:16px 32px 16px 18px;border-radius:90px;background:var(--bg19)"><span class="ring" style="background:radial-gradient(circle,var(--bg20) 58%,transparent 60%),conic-gradient(var(--bg23) 0 100%)"></span><span style="text-align:left"><b style="font-size:24px">6개</b><br><span style="font-size:16px;color:var(--fg14)">자격증</span></span></div>
 </div>
@@ -313,22 +314,24 @@ html{scroll-behavior:smooth}
 <script>
 (function(){
 var all=[
-{ n: '02', cat: '분석', title: '경제학적 산업분석', desc: '마이클 포터의 Five Forces로 한국 남성 뷰티 시장의 구조를 분석했습니다.', pages: 12, url: 'pdf/week02.pdf', img: 'img/p02.webp' },
-{ n: '03', cat: '분석', title: '사업단위분석 · How to Present', desc: 'BCG 매트릭스와 Key message–Why–What 구조로 남성 고기능성 더마 진입 전략을 정리했습니다.', pages: 14, url: 'pdf/week03.pdf', img: 'img/p03.webp' },
-{ n: '04', cat: '분석', title: '전략사업단위 분석 (3C)', desc: '오마에 겐이치의 3C 분석을 Claude 스킬 three-c-market-entry로 만들고, 남성 기능성 화장품 시장 진입 전략을 도출했습니다.', pages: 18, url: 'pdf/week04.pdf', img: 'img/p04.webp' },
-{ n: '05', cat: '분석', title: '경쟁자정보획득', desc: '바이브 코딩으로 경쟁 분석·가격 시나리오 대시보드(PRISM-REFRACTION)를 만들었습니다.', pages: 3, url: 'pdf/week05.pdf', img: 'img/p05.webp' },
-{ n: '06', cat: '브랜딩·상품', title: 'Branding', desc: 'Brand DNA 스킬로 신상품의 업태를 분석하고 CELLESTIAL 브랜드 전략 프레임워크를 설계했습니다.', pages: 25, url: 'pdf/week06.pdf', img: 'img/p06.webp' },
-{ n: '07', cat: '브랜딩·상품', title: '상품개발 · PRD', desc: 'PRD 스킬로 남성 그루밍 디바이스 윤곽청천의 제품 요구사항 문서를 작성했습니다.', pages: 17, url: 'pdf/week07.pdf', img: 'img/p07.webp' },
-{ n: '08', cat: '브랜딩·상품', title: '마케팅플랜 개발', desc: 'AARRR × 마케팅 포트폴리오로 윤곽청천의 12개월 마케팅 플랜을 세웠습니다.', pages: 44, url: 'pdf/week08.pdf', img: 'img/p08.webp' },
-{ n: '09–10', cat: '매장·디지털', title: 'Place 선택 · 20평 매장', desc: 'CELLESTIAL 20평 오프라인 매장 THE MONOLITH LAB의 컨셉부터 도면, 예산까지 디자인했습니다.', pages: 39, url: 'pdf/week0910.pdf', img: 'img/p0910.webp' },
-{ n: '11–12', cat: '매장·디지털', title: 'Merchandising · 온라인 대시보드', desc: '세종 나성동 20평 남성화장품 매장의 MD 기획서 Step 1~17과 머천다이징 대시보드를 만들었습니다.', pages: 184, url: 'pdf/week1112.pdf', img: 'img/p1112.webp' },
-{ n: '13', cat: '매장·디지털', title: '디지털 마케팅', desc: '스마트스토어 상세페이지, 모션그래픽 3편, 매장·대시보드·앱 QR을 제작했습니다.', pages: 10, url: 'pdf/week13.pdf', img: 'img/p13.webp' }
+{ n: '02', cat: '분석', title: '경제학적 산업분석', desc: '마이클 포터의 Five Forces 모델로 한국 남성 뷰티 시장의 구조를 분석했습니다.', pages: 12, url: 'pdf/week02.pdf', pptx: 'pptx/week02.pptx', img: 'img/c02.webp' },
+{ n: '03', cat: '분석', title: '사업단위분석 · How to Present', desc: 'BCG 매트릭스로 남성 고기능성 더마 코스메틱 진입 비책을 세우고 Key message–Why–What 구조로 정리했습니다. 나만의 PPT 디자인 프롬프트를 Gemini·NotebookLM에 적용한 결과도 담았습니다.', pages: 15, url: 'pdf/week03.pdf', pptx: 'pptx/week03.pptx', img: 'img/c03.webp' },
+{ n: '04', cat: '분석', title: '전략사업단위 분석 (3C)', desc: '3C 분석 GEM을 Claude 스킬 three-c-market-entry로 다시 만들고, 한국 남성 기능성 화장품 시장 진입 전략을 도출했습니다.', pages: 18, url: 'pdf/week04.pdf', pptx: 'pptx/week04.pptx', img: 'img/c04.webp' },
+{ n: '05', cat: '분석', title: '경쟁자정보획득', desc: '생성형 AI로 프리즘 굴절 무색 선스크린의 차별화 포인트를 찾고, 바이브 코딩으로 경쟁 분석·가격 시나리오 대시보드(PRISM-REFRACTION)를 만들었습니다.', pages: 3, url: 'pdf/week05.pdf', pptx: 'pptx/week05.pptx', img: 'img/c05.webp' },
+{ n: '06', cat: '브랜딩·상품', title: 'Branding', desc: 'Brand DNA 스킬 brand-dna-builder로 한국 남성 화장품 유통 업태를 분석하고 CELLESTIAL 브랜드 전략 프레임워크를 설계했습니다.', pages: 25, url: 'pdf/week06.pdf', pptx: 'pptx/week06.pptx', img: 'img/c06.webp' },
+{ n: '07', cat: '브랜딩·상품', title: '상품개발 · PRD', desc: 'PRD 생성기 GEM과 Claude 스킬 prd-pptx-writer로 그루밍 디바이스 윤곽청천(輪廓靑天)의 제품 요구사항 문서를 작성했습니다.', pages: 17, url: 'pdf/week07.pdf', pptx: 'pptx/week07.pptx', img: 'img/c07.webp' },
+{ n: '08–09', cat: '브랜딩·상품', title: '비즈니스모델 캔버스 개발', desc: '마케팅플랜 스킬 brand-marketing-plan으로 윤곽청천의 비즈니스 모델 캔버스(9블록)와 AARRR 12개월 마케팅 플랜을 만들었습니다. 핵심은 본체는 진입권, 리필이 이익.', pages: 45, url: 'pdf/week0809.pdf', pptx: 'pptx/week0809.pptx', img: 'img/c0809.webp' },
+{ n: '10', cat: '매장·MD', title: '마케팅 중 Place 선택', desc: '매장 디자인 스킬 offline-store-design으로 CELLESTIAL 20평 오프라인 매장 THE MONOLITH LAB의 컨셉·도면·조명·VMD·예산을 제안했습니다.', pages: 39, url: 'pdf/week10.pdf', pptx: 'pptx/week10.pptx', img: 'img/c10.webp' },
+{ n: '11', cat: '매장·MD', title: 'Merchandising', desc: 'MD 기획 스킬 mens-cosmetics-store-md-plan으로 세종 나성동 20평 남성화장품 매장의 머천다이징 기획서 Step 1~17(상품 구성·재고·자금 계획)을 작성했습니다.', pages: 163, url: 'pdf/week11.pdf', pptx: 'pptx/week11.pptx', img: 'img/c11.webp' },
+{ n: '12', cat: '온라인·디지털', title: '온라인사이트 · 광고캠페인', desc: '윤곽청천 스마트스토어 상세페이지, 직접 만든 제품 홍보 앱(QR), 윤곽청천·CELLESTIAL 모션그래픽 3편을 제작했습니다.', pages: 14, url: 'pdf/week12.pdf', pptx: 'pptx/week12.pptx', img: 'img/c12.webp' },
+{ n: '13', cat: '온라인·디지털', title: '디지털 마케팅', desc: 'Merchandising 대시보드(Step 1~17), 세종 그루밍 랩 디지털 마케팅 KPI 대시보드, CELLESTIAL 디지털 마케팅 대시보드를 만들었습니다.', pages: 29, url: 'pdf/week13.pdf', pptx: 'pptx/week13.pptx', img: 'img/c13.webp' },
+{ n: '14', cat: '온라인·디지털', title: '자기소개 사이트 만들기', desc: '2~13주 산출물을 모은 이 포트폴리오 사이트와 QR, 매장 디자인·머천다이징 대시보드 QR을 정리했습니다.', pages: 8, url: 'pdf/week14.pdf', pptx: 'pptx/week14.pptx', img: 'img/c14.webp' }
 ];
-var cats=['전체','분석','브랜딩·상품','매장·디지털'];var f='전체',idx=0;
+var cats=['전체','분석','브랜딩·상품','매장·MD','온라인·디지털'];var f='전체',idx=0;
 function list(){return f==='전체'?all:all.filter(function(w){return w.cat===f});}
 function render(){var L=list();if(idx>=L.length)idx=0;var c=L[idx];
 document.querySelectorAll('[data-f]').forEach(function(e){e.textContent=c[e.getAttribute('data-f')];});
-document.querySelectorAll('[data-href]').forEach(function(e){e.href=c.url;});
+document.querySelectorAll('[data-href]').forEach(function(e){e.href=c.url;});document.querySelectorAll('[data-pptx]').forEach(function(e){e.href=c.pptx;});
 var im=document.getElementById('curimg');im.src=c.img;im.alt='WEEK '+c.n+' 산출물 표지';
 var fb=document.getElementById('filters');fb.innerHTML='';cats.forEach(function(k){var b=document.createElement('button');b.type='button';b.className='pill';b.textContent=k;b.style.background=k===f?'var(--pill-active)':'var(--pill-bg)';b.setAttribute('aria-pressed',k===f);b.onclick=function(){f=k;idx=0;render();};fb.appendChild(b);});
 var d=document.getElementById('dots');d.innerHTML='';L.forEach(function(w,i){var b=document.createElement('button');b.type='button';b.textContent='W'+w.n;b.setAttribute('style','border:1px solid var(--dot-bd);border-radius:999px;padding:6px 14px;font-size:14px;cursor:pointer;color:'+(i===idx?'var(--on-accent)':'var(--dot-fg)')+';background:'+(i===idx?'var(--dot-active)':'transparent'));b.onclick=function(){idx=i;render();};d.appendChild(b);});}
