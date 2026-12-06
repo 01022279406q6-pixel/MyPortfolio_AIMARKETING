@@ -358,6 +358,7 @@ render();
 (function(){var v=document.getElementById('reel'),pb=document.getElementById('reelPlay'),mb=document.getElementById('reelMute'),vol=document.getElementById('reelVol'),bar=document.getElementById('reelBar'),hint=document.getElementById('reelHint');
 if(!v)return;var userMuted=false,userPaused=false,rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
 v.volume=0.4;
+function musicOn(){return Array.prototype.some.call(document.querySelectorAll('#music audio'),function(a){return !a.paused&&!a.ended;});}
 function ui(){pb.classList.toggle('paused',v.paused);pb.setAttribute('aria-label',v.paused?'재생':'일시정지');var m=v.muted||v.volume===0;mb.classList.toggle('muted',m);mb.setAttribute('aria-label',m?'소리 켜기':'소리 끄기');hint.hidden=!m;}
 function start(){v.muted=false;v.volume=parseFloat(vol.value);var p=v.play();if(p&&p.catch){p.catch(function(){v.muted=true;v.play().catch(function(){});ui();});}ui();}
 if(!rm){start();}else{ui();}
@@ -369,7 +370,7 @@ hint.onclick=function(){unmute();};
 vol.oninput=function(){var x=parseFloat(vol.value);v.volume=x;v.muted=(x===0);userMuted=v.muted;ui();};
 v.addEventListener('play',ui);v.addEventListener('pause',ui);v.addEventListener('volumechange',ui);
 v.addEventListener('timeupdate',function(){bar.style.width=(v.currentTime/(v.duration||20)*100)+'%';});
-if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting||e.intersectionRatio<0.3){if(!v.paused){v.pause();v._auto=true;}}else if(v._auto&&!userPaused){v._auto=false;v.play().catch(function(){});}});},{threshold:[0,0.3,0.6]}).observe(v);}
+if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting||e.intersectionRatio<0.3){if(!v.paused){v.pause();v._auto=true;}}else if(v._auto&&!userPaused){if(musicOn()){return;}v._auto=false;v.play().catch(function(){});}});},{threshold:[0,0.3,0.6]}).observe(v);}
 })();
 var tt=document.getElementById('toTop');function onS(){tt.classList.toggle('show',window.scrollY>400);}
 window.addEventListener('scroll',onS,{passive:true});onS();
