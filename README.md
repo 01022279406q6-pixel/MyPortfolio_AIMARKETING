@@ -6,3 +6,6 @@ AI 마케팅 수업 2~13주차 산출물(PDF), 경력·수상·자격, AI 활용
 - `index.html` — 홈페이지 (정적 HTML)
 - `img/` — 캐릭터 이미지, 산출물 표지
 - `pdf/` — 주차별 산출물 PDF
+
+## 쇼릴 배경음악
+- Upbeat Future Bass – So Easy · BombinSound · [Pixabay](https://pixabay.com/music/future-bass-upbeat-future-bass-so-easy-581626/) (Pixabay Content License, 상업적 무료 사용)
